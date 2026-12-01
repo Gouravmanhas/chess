@@ -1103,7 +1103,7 @@ elif opt == "🤖 Chat Bot":
         messages = [system_msg] + st.session_state.chat_history[-10:]
 
         with st.chat_message("assistant"):
-            with st.spinner("Finding an available free AI model..."):
+            with st.spinner("Thinking..."):
 
                 try:
                     response = requests.post(
